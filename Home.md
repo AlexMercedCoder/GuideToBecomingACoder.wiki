@@ -1,1 +1,1 @@
-Welcome to the GuideToBecomingACoder wiki!
+Look for resources on the menu to the right!
